@@ -18,7 +18,8 @@ To create orthographic view of given 3D model
 4. Finish the sketch and use the Extrude command to provide the required thickness to the tabletop, creating a three-dimensional solid body.
 5. Create a new sketch on the bottom face of the tabletop and draw the rectangular profiles for the table legs at the four corners of the tabletop.
 6. Apply the required dimensions to the leg profiles and ensure that all four legs are properly positioned and aligned with the tabletop.
-7. Use the Extrude command to extend the four leg profiles downward to the required height of 30 mm, forming the complete table structure.![Uploading Screenshot 2026-12-07 083236.png…]()
+7. Use the Extrude command to extend the four leg profiles downward to the required height of 30 mm, forming the complete table structure.
+![Uploading Screenshot 2026-12-07 083236.png…]()
 
 8. Check the overall height of the table and ensure that the tabletop and legs match the dimensions specified in the given drawing.
 9. Apply suitable visual appearance and modify the view using the Orbit, Zoom, and Pan tools to inspect the table model from different angles.
