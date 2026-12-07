@@ -1,5 +1,5 @@
-<img width="1915" height="851" alt="Screenshot 2026-12-07 083236" src="https://github.com/user-attachments/assets/88fd52c9-98f0-4ea0-840d-1f6e30028ef6" /># EX No.5.2.DESIGN THE 3D MODEL AS PROVIDED AND CONVERT TO ORTHOGRAPHIC VIEW
-## DATE:
+No.5.2.DESIGN THE 3D MODEL AS PROVIDED AND CONVERT TO ORTHOGRAPHIC VIEW
+## DATE: 16-11-2026
 
 ## AIM: 
 To create orthographic view of given 3D model
