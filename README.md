@@ -11,31 +11,25 @@ To create orthographic view of given 3D model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-
-### STEP-1:
-Open Fusion 360 and select file and click new file
-
-### STEP-2:
-Select sketch option and choose create sketch
-
-### STEP-3: 
-1. Create the sketch using circle, line, trim operations as shown in figure
-2. Apply finish sketch 
-
-### STEP-4:
- Use the extrude option to convert the 2D to 3D.
-
-### STEP-5:
-Switch to drawing mode from design mode 
-          
-### STEP-6:
-1. Select the base view and position the model to project from base view 
-2. Select the projected view to generate orthographic projections
+1. First, open the Fusion 360 software and create a new design by selecting the appropriate workspace and setting the units to millimeters.
+2. Select the XY plane and create a new sketch using the Create Sketch command, then draw a square tabletop with the dimensions of 30 × 30 mm using the Rectangle tool.
+3. Apply the required dimensions to the sketch using the Sketch Dimension command and ensure that the tabletop is accurately drawn according to the given engineering drawing.
+4. Finish the sketch and use the Extrude command to provide the required thickness to the tabletop, creating a three-dimensional solid body.
+5. Create a new sketch on the bottom face of the tabletop and draw the rectangular profiles for the table legs at the four corners of the tabletop.
+6. Apply the required dimensions to the leg profiles and ensure that all four legs are properly positioned and aligned with the tabletop.
+7. Use the Extrude command to extend the four leg profiles downward to the required height of 30 mm, forming the complete table structure.
+8. Check the overall height of the table and ensure that the tabletop and legs match the dimensions specified in the given drawing.
+9. Apply suitable visual appearance and modify the view using the Orbit, Zoom, and Pan tools to inspect the table model from different angles.
+10. Finally, verify the dimensional accuracy of the completed 3D model, save the design with the appropriate experiment name, and generate the required isometric view for documentation.
 
 ## INPUT
-![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
+
+<img width="1107" height="762" alt="Screenshot 2026-12-07 080732" src="https://github.com/user-attachments/assets/1f00c236-f290-4d6f-80ce-bfe7720e6485" />
+
 
 ## OUTPUT
+
+<img width="1912" height="921" alt="Screenshot 2026-12-07 080756" src="https://github.com/user-attachments/assets/c5c05cd0-821c-4e44-a2a9-482abf9a2a00" />
 
 
 ## RESULT:
